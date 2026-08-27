@@ -1,0 +1,33 @@
+{
+    "name": "R Development",
+
+    "build": {
+        "dockerfile": "Dockerfile"
+    },
+    "updateRemoteUserUID": true,
+
+    "runArgs": [
+        "--userns=keep-id"
+    ],
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "REditorSupport.r",
+                "REditorSupport.r-lsp",
+                "RDebugger.r-debugger",
+                "mokus0.rmarkdown",
+                "mechatroner.rainbow-csv",
+                "mhutchie.git-graph",
+                "christian-kohler.path-intellisense"
+            ],
+            "settings": {
+                "r.bracketedPaste": true,
+                "r.plot.useHttpgd": true,
+                "r.lsp.enabled": true,
+                "editor.formatOnSave": true,
+                "terminal.integrated.defaultProfile.linux": "zsh"
+            }
+        }
+    },
+    "postCreateCommand": "R -q -e 'if(!requireNamespace(\"vscDebugger\", quietly=TRUE)){install.packages(c(\"R6\",\"jsonlite\",\"remotes\"), repos=\"https://cloud.r-project.org\"); remotes::install_github(\"ManuelHentschel/vscDebugger\", upgrade=\"never\")}'"
+}
