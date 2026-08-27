@@ -6,7 +6,7 @@ counts <- c(5, 10, 15, 20, 25, 30)
 data <- data.frame(Word = greetings, Value = counts)
 
 # 3. Print de data to the console
-print("Hier is je eerste R data-frame:")
+print("Here is your first R data-frame:")
 print(data)
 
 # 4. Create graphics directly
