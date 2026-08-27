@@ -1,5 +1,5 @@
-# 1. Maak een simpele dataset (Vector)
-groeten <- c("Hello", "World", "Met", "R", "In", "Devcontainer")
+# 1. Create simple dataset (Vector)
+groeten <- c("Hello", "World", "With", "R", "In", "Devcontainer")
 aantallen <- c(5, 10, 15, 20, 25, 30)
 
 # 2. Combineer het in een Data Frame (tabel)
@@ -13,6 +13,6 @@ print(data)
 barplot(data$Waarde, 
         names.arg = data$Woord, 
         col = "skyblue", 
-        main = "Mijn Eerste R Grafiek", 
+        main = "My First R Grafiek", 
         ylab = "Waardes")
 
